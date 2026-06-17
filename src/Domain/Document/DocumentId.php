@@ -2,28 +2,8 @@
 
 namespace App\Domain\Document;
 
-use InvalidArgumentException;
-use Stringable;
+use App\Domain\Common\Uuid;
 
-final readonly class DocumentId implements Stringable
+final readonly class DocumentId extends Uuid
 {
-    private const UUID_PATTERN = '/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/';
-
-    public string $value;
-
-    public function __construct(string $value)
-    {
-        $value = strtolower($value);
-
-        if (preg_match(self::UUID_PATTERN, $value) !== 1) {
-            throw new InvalidArgumentException(sprintf('DocumentId must be a valid UUID, "%s" given.', $value));
-        }
-
-        $this->value = $value;
-    }
-
-    public function __toString(): string
-    {
-        return $this->value;
-    }
 }
