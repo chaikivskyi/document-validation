@@ -1,5 +1,5 @@
 {
-    "name": "chaikivskyi/avenga-test",
+    "name": "chaikivskyi/document-validation",
     "type": "project",
     "autoload": {
         "psr-4": {
