@@ -81,7 +81,7 @@ final class Container
             $constructor->getParameters(),
         );
 
-        return $class->newInstanceArgs($arguments);
+        return $reflectionClass->newInstanceArgs($arguments);
     }
 
     private function resolveParameter(string $class, ReflectionParameter $parameter): mixed
