@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8950fd4522a3a123b22c73cb09866d90",
+    "content-hash": "79046e9c212a3d462574a733ef23da0b",
     "packages": [
         {
             "name": "symfony/polyfill-uuid",
@@ -2095,7 +2095,10 @@
     "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": {},
+    "platform": {
+        "php": "^8.4",
+        "ext-mbstring": "*"
+    },
     "platform-dev": {},
     "plugin-api-version": "2.6.0"
 }
